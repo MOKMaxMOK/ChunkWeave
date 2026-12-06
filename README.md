@@ -1,4 +1,4 @@
-[繁體中文](./README.md) | **English**
+[繁體中文](./README.ENG.md.md) | **English**
 
 # 語塊 · Lexical Chunks
 
